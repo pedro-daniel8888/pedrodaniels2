@@ -1,5 +1,5 @@
 # pedrodaniels2
-## hi there, a im Pedro, and a begginer in a tech course 👋
+## hi there, a im Pedro, and a begginer in programation and finishing a tech course 👋
 <!--
 **camilafernanda2/camilafernanda2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started:
